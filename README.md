@@ -96,6 +96,20 @@ argument:
       --output_dir ./results/mtp_only_eval
     ```
 
+## Citation
+Please cite [Efficient and Robust Drafting with Multi-Token Prediction](https://arxiv.org/abs/2611.25813).
+```
+@misc{galgani2026efficientrobustdraftingmultitoken,
+      title={Efficient and Robust Drafting with Multi-Token Prediction}, 
+      author={Filippo Galgani and Ziwei Ji and Omri Homburger and Ganesh Jawahar and Michelle Ramanovich and Ivan Korotkov and Luciano Martins and Utku Evci and Edouard Yvinec and Pooja Consul and Vivek Kumar and Tal Schuster},
+      year={2026},
+      eprint={2611.25813},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2611.25813}, 
+}
+```
+
 ## Disclaimer
 
 This project is intended for demonstration purposes only. It is not
